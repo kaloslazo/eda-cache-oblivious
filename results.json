@@ -1,0 +1,18 @@
+{
+  "hardware": "Apple M5",
+  "cache_line_bytes": 128,
+  "B": 32,
+  "L2_bytes": 6291456,
+  "Q": 1000000,
+  "T": 10,
+  "resultados": [
+    {"N": 500000, "h": 19, "bst_ns": 11.0619, "veb_ns": 19.3174, "speedup": 0.5726, "log32N": 3.8000, "ok": true},
+    {"N": 1000000, "h": 20, "bst_ns": 15.4238, "veb_ns": 23.7715, "speedup": 0.6488, "log32N": 4.0000, "ok": true},
+    {"N": 2000000, "h": 21, "bst_ns": 59.0563, "veb_ns": 33.8605, "speedup": 1.7441, "log32N": 4.2000, "ok": true},
+    {"N": 3000000, "h": 22, "bst_ns": 68.4513, "veb_ns": 47.5491, "speedup": 1.4396, "log32N": 4.4000, "ok": true},
+    {"N": 4000000, "h": 22, "bst_ns": 80.6023, "veb_ns": 48.5086, "speedup": 1.6616, "log32N": 4.4000, "ok": true},
+    {"N": 5000000, "h": 23, "bst_ns": 139.9649, "veb_ns": 73.1002, "speedup": 1.9147, "log32N": 4.6000, "ok": true},
+    {"N": 7000000, "h": 23, "bst_ns": 175.5132, "veb_ns": 85.5861, "speedup": 2.0507, "log32N": 4.6000, "ok": true},
+    {"N": 10000000, "h": 24, "bst_ns": 252.4097, "veb_ns": 103.7227, "speedup": 2.4335, "log32N": 4.8000, "ok": true}
+  ]
+}
